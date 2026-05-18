@@ -1,1 +1,3 @@
 .idea
+#for local testing:
+docker-compose.yml 
